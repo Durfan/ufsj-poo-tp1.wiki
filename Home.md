@@ -1,4 +1,5 @@
 # Programação Orientada a Objetos
+## Trabalho Prático 01
 
 O sistema de gestão de produtividade acadêmica do Departamento de Ciência da Computação da Universidade Federal de São João del-Rei busca oferecer aos docentes o gerenciamento da produção acadêmica de projetos conduzidos pelo laboratório de pesquisa.
 
@@ -6,7 +7,7 @@ Um laboratório de pesquisa é formado por colaboradores (alunos de graduação,
 
 Os colaboradores de um laboratório possuem dois tipos de produção acadêmica: publicações e orientações. Todos os colaboradores podem ter publicações, porém somente os professores podem ter orientações. Uma publicação é produzida por um ou mais autores. Uma publicação deve ter título, nome da conferência onde foi publicada, ano de publicação e projeto de pesquisa associado. Uma publicação só poderá ser associada a um projeto quando o status do projeto estiver "Em andamento". As orientações devem ser feitas por professores, os quais devem orientar alunos do laboratório.
 
-## Requisitos Funcionais
+### Requisitos Funcionais
 
 1. O sistema deve permitir o cadastro e edição de projetos de pesquisa.
    * **Alocação de participantes**. Deve existir pelo menos um professor alocado para o projeto. Um aluno de graduação não pode participar de mais de dois projetos “em andamento”. A alocação deve ser permitida apenas quando o projeto estiver “em elaboração”.
