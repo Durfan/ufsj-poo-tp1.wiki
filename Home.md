@@ -9,12 +9,12 @@ Os colaboradores de um laboratório possuem dois tipos de produção acadêmica:
 ### Requisitos Funcionais
 
 1. O sistema deve permitir o cadastro e edição de projetos de pesquisa.
-   * **Alocação de participantes**. Deve existir pelo menos um professor alocado para o projeto. Um aluno de graduação não pode participar de mais de dois projetos “em andamento”. A alocação deve ser permitida apenas quando o projeto estiver “em elaboração”.
+   * **Alocação de participantes**. Deve existir pelo menos um professor alocado para o projeto. Um aluno de graduação não pode participar de mais de dois projetos `em andamento`. A alocação deve ser permitida apenas quando o projeto estiver `em elaboração`.
    * **Alteração do status**
       * `Em elaboração` para `Em andamento`. O professor gerente deve poder iniciar um projeto apenas se constarem todas as informações básicas a respeito do projeto cadastradas.
       * `Em andamento` para `Concluído`. O gerente deve poder concluir um projeto apenas se existirem publicações associadas ao projeto.
 
-1. O sistema deve permitir a inclusão de informações referentes à produção acadêmica. Uma publicação só poderá ser associada a um projeto quando o status do projeto estiver “Em andamento”.
+1. O sistema deve permitir a inclusão de informações referentes à produção acadêmica. Uma publicação só poderá ser associada a um projeto quando o status do projeto estiver `Em andamento`.
 
 1. O sistema deve oferecer as seguintes consultas:
    * **Consulta por colaborador**: dado o nome de um colaborador, o sistema deve mostrar suas informações: nome, e-mail, um histórico contendo a lista de projetos nos quais este colaborador participou, incluindo os projetos em andamento ordenados de forma decrescente pela data de término, incluindo também a lista de sua produção acadêmica. A produção acadêmica deve ser ordenada de forma decrescente de data (ano).
