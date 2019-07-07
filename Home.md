@@ -1,5 +1,4 @@
-# Programação Orientada a Objetos
-## Trabalho Prático 01
+# Programação Orientada a Objetos - TP1
 
 O sistema de gestão de produtividade acadêmica do Departamento de Ciência da Computação da Universidade Federal de São João del-Rei busca oferecer aos docentes o gerenciamento da produção acadêmica de projetos conduzidos pelo laboratório de pesquisa.
 
